@@ -1,0 +1,14 @@
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\OutlookOof.Scheduler.exe.config
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\OutlookOof.Scheduler.exe
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\OutlookOof.Scheduler.pdb
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\Newtonsoft.Json.dll
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\OutlookOof.Core.dll
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\bin\Release\net48\OutlookOof.Core.pdb
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.csproj.AssemblyReference.cache
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.GeneratedMSBuildEditorConfig.editorconfig
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.AssemblyInfoInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.AssemblyInfo.cs
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.csproj.CoreCompileInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookO.503CAEF5.Up2Date
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.exe
+D:\codex\outlook-oof\src\OutlookOof.Scheduler\obj\Release\net48\OutlookOof.Scheduler.pdb

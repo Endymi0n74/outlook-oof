@@ -1,0 +1,10 @@
+D:\codex\outlook-oof\src\OutlookOof.Launcher\bin\Release\net48\OutlookOof.Launcher.exe.config
+D:\codex\outlook-oof\src\OutlookOof.Launcher\bin\Release\net48\OutlookOof.Launcher.exe
+D:\codex\outlook-oof\src\OutlookOof.Launcher\bin\Release\net48\OutlookOof.Launcher.pdb
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.csproj.AssemblyReference.cache
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.GeneratedMSBuildEditorConfig.editorconfig
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.AssemblyInfoInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.AssemblyInfo.cs
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.csproj.CoreCompileInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.exe
+D:\codex\outlook-oof\src\OutlookOof.Launcher\obj\Release\net48\OutlookOof.Launcher.pdb

@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = OutlookOof.Launcher
+build_property.ProjectDir = D:\codex\outlook-oof\src\OutlookOof.Launcher\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 

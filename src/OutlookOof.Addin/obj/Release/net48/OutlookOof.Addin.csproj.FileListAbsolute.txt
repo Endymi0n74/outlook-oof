@@ -1,0 +1,13 @@
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.csproj.AssemblyReference.cache
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.GeneratedMSBuildEditorConfig.editorconfig
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.AssemblyInfoInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.AssemblyInfo.cs
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.csproj.CoreCompileInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Addin\bin\Release\net48\OutlookOof.Addin.dll
+D:\codex\outlook-oof\src\OutlookOof.Addin\bin\Release\net48\OutlookOof.Addin.pdb
+D:\codex\outlook-oof\src\OutlookOof.Addin\bin\Release\net48\Newtonsoft.Json.dll
+D:\codex\outlook-oof\src\OutlookOof.Addin\bin\Release\net48\OutlookOof.Core.dll
+D:\codex\outlook-oof\src\OutlookOof.Addin\bin\Release\net48\OutlookOof.Core.pdb
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookO.A611508D.Up2Date
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.dll
+D:\codex\outlook-oof\src\OutlookOof.Addin\obj\Release\net48\OutlookOof.Addin.pdb

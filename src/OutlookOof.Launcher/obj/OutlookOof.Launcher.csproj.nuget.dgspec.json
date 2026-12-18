@@ -1,0 +1,67 @@
+{
+  "format": 1,
+  "restore": {
+    "D:\\codex\\outlook-oof\\src\\OutlookOof.Launcher\\OutlookOof.Launcher.csproj": {}
+  },
+  "projects": {
+    "D:\\codex\\outlook-oof\\src\\OutlookOof.Launcher\\OutlookOof.Launcher.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "D:\\codex\\outlook-oof\\src\\OutlookOof.Launcher\\OutlookOof.Launcher.csproj",
+        "projectName": "OutlookOof.Launcher",
+        "projectPath": "D:\\codex\\outlook-oof\\src\\OutlookOof.Launcher\\OutlookOof.Launcher.csproj",
+        "packagesPath": "D:\\codex\\.nuget-packages",
+        "outputPath": "D:\\codex\\outlook-oof\\src\\OutlookOof.Launcher\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "D:\\codex\\outlook-oof\\NuGet.Config",
+          "C:\\Users\\endymion\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net48"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net48": {
+            "framework": "net48",
+            "targetAlias": "net48",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "10.0.400"
+      },
+      "frameworks": {
+        "net48": {
+          "framework": "net48",
+          "targetAlias": "net48",
+          "dependencies": {
+            "Microsoft.NETFramework.ReferenceAssemblies": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[1.0.3, )",
+              "autoReferenced": true
+            }
+          },
+          "runtimeIdentifierGraphPath": "c:\\program files\\dotnet\\sdk\\10.0.400\\RuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "win-x86": {
+          "#import": []
+        }
+      }
+    }
+  }
+}

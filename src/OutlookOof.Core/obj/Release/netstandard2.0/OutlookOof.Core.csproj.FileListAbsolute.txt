@@ -1,0 +1,10 @@
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.csproj.AssemblyReference.cache
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.AssemblyInfoInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.AssemblyInfo.cs
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.csproj.CoreCompileInputs.cache
+D:\codex\outlook-oof\src\OutlookOof.Core\bin\Release\netstandard2.0\OutlookOof.Core.deps.json
+D:\codex\outlook-oof\src\OutlookOof.Core\bin\Release\netstandard2.0\OutlookOof.Core.dll
+D:\codex\outlook-oof\src\OutlookOof.Core\bin\Release\netstandard2.0\OutlookOof.Core.pdb
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.dll
+D:\codex\outlook-oof\src\OutlookOof.Core\obj\Release\netstandard2.0\OutlookOof.Core.pdb
